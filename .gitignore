@@ -1,0 +1,18 @@
+# Compilación
+target/
+dist/
+.cache/
+
+# Configuración local y bitácora (contienen datos de cada equipo)
+config.properties
+tutorias.log*
+
+# IDEs
+nbproject/private/
+nbactions.xml
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project

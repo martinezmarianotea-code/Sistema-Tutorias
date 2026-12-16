@@ -1,0 +1,79 @@
+=====================================================================
+ SISTEMA DE GESTIÓN Y CONTROL DE TUTORÍAS  -  Versión 1.0
+ Escuela Secundaria General Salina Cruz No. 3
+=====================================================================
+
+Requisito: Windows 10 u 11 de 64 bits. NO hay que instalar nada más:
+Java y MySQL ya vienen incluidos en esta carpeta.
+
+---------------------------------------------------------------------
+ CÓMO USARLO
+---------------------------------------------------------------------
+1. Descomprima TODO el archivo .zip (clic derecho > "Extraer todo...")
+   en una carpeta como C:\SistemaTutorias, el Escritorio o Documentos.
+   No abra el programa desde dentro del .zip.
+
+2. Abra SistemaTutorias.exe (doble clic).
+   Si Windows dice "Windows protegió su PC", presione
+   "Más información" > "Ejecutar de todas formas".
+
+3. La primera vez tarda unos segundos: prepara la base de datos con
+   datos de ejemplo. Después abre en pocos segundos.
+
+4. Inicie sesión con alguna de estas cuentas:
+
+     Rol                     Usuario        Contraseña
+     Servicios Escolares     admin          admin123
+     Coordinador             coordinador    coord123
+     Director                director       director123
+     Tutores                 lgarcia, mlopez, jramirez, acruz  /  tutor123
+
+Al cerrar el programa, la base de datos se apaga sola.
+
+---------------------------------------------------------------------
+ CONTENIDO DE ESTA CARPETA
+---------------------------------------------------------------------
+  SistemaTutorias.exe     El programa.
+  Manual_de_Usuario.pdf   Manual con instrucciones por rol.
+  codigo-fuente\          Proyecto completo para abrir en NetBeans.
+  jre\                    Java incluido.
+  mysql\                  MySQL 8.4 incluido.
+  datos\                  Se crea sola: aquí se guarda la información.
+                          No la borre.
+
+---------------------------------------------------------------------
+ ABRIR EL CÓDIGO EN NETBEANS
+---------------------------------------------------------------------
+1. Cierre SistemaTutorias.exe si está abierto (no pueden estar
+   abiertos los dos al mismo tiempo).
+2. En NetBeans: File > Open Project... y elija la carpeta
+   "codigo-fuente". La primera vez descarga librerías (requiere
+   internet).
+3. Presione Run (F6). Usa el mismo MySQL y los mismos datos que el .exe.
+
+---------------------------------------------------------------------
+ VER LA BASE DE DATOS (MySQL Workbench u otro cliente)
+---------------------------------------------------------------------
+Con el sistema abierto, conéctese a:
+  Servidor: 127.0.0.1   Puerto: 3399   Usuario: root   Contraseña: (vacía)
+Base de datos: tutorias. El servidor solo acepta conexiones de esta
+misma computadora.
+
+---------------------------------------------------------------------
+ RESPALDO
+---------------------------------------------------------------------
+Con el programa cerrado, copie la carpeta "datos" a una USB.
+Para restaurar, vuelva a ponerla en su lugar.
+
+---------------------------------------------------------------------
+ PROBLEMAS FRECUENTES
+---------------------------------------------------------------------
+* "No se encontró la carpeta jre": descomprima el .zip completo y abra
+  el programa desde la carpeta extraída.
+* "El Sistema de Tutorías ya está abierto": búsquelo en la barra de
+  tareas (o cierre NetBeans si lo ejecutó desde ahí).
+* El antivirus bloquea el programa: agregue la carpeta como excepción
+  (pasa a veces con programas nuevos sin firma digital).
+* Si prefiere usar un MySQL instalado en la computadora: en la ventana
+  de inicio de sesión, "Configurar conexión a la base de datos".
+* Los errores se registran en tutorias.log (útil para soporte).
