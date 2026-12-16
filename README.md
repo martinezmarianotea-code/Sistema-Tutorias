@@ -1,5 +1,7 @@
 # Sistema de Gestión y Control de Tutorías
 
+![Java 17+](https://img.shields.io/badge/Java-17%2B-orange) ![MySQL 8 / MariaDB](https://img.shields.io/badge/MySQL%208%20%7C%20MariaDB-4479A1) ![Pruebas: 61](https://img.shields.io/badge/pruebas-61%20correctas-2ea44f) ![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue)
+
 **Escuela Secundaria General Salina Cruz No. 3**
 
 Aplicación de escritorio en **Java (Swing) + MySQL** para administrar estudiantes, tutores,
@@ -218,3 +220,12 @@ MySQL 8.4 y el código fuente, así que la computadora de la escuela **no necesi
 MySQL Community Server (GPL v2, `mysql/LICENSE.txt`), Eclipse Temurin (GPL v2 con *Classpath
 Exception*), FlatLaf (Apache 2.0), MySQL Connector/J (GPL v2 con *Universal FOSS Exception*) y
 OpenPDF (LGPL/MPL).
+
+## Licencia
+
+Código bajo licencia [MIT](LICENSE). Los datos de `database/datos_prueba.sql` y las capturas son ficticios.
+
+## English summary
+
+Desktop application (**Java Swing + MySQL/MariaDB**) to manage school tutoring: students, tutors, assignments, sessions, follow-ups, per-student history and PDF reports, with role-based access (school services, coordinator, principal, tutor). Passwords are stored as salted SHA-256, business rules are enforced in the service layer, and 61 unit and integration tests cover every module. Build with `mvn package`; run the integration tests against any MySQL 8 / MariaDB server with `mvn test -Dprueba.host=… -Dprueba.puerto=… -Dprueba.usuario=… -Dprueba.contrasena=…`. All demo data is fictional.
+
